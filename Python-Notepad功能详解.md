@@ -1,1 +1,1 @@
-Python Notepad功能列表
+Python Notepad功能列表，点击右边的▼查看更多内容
