@@ -1,6 +1,6 @@
 # Python Notepad 中文Wiki
 Python Notepad是一个使用Python和Tkinter实现的记事本。美化使用[sv-ttk](https://github.com/rdbende/Sun-Valley-ttk-theme)。
-它目前已经更新了12个版本，几个主要版本界面如下  
+它目前已经更新了13个版本，几个主要版本界面如下  
 ## 1.0:  
 ![image](https://github.com/WangHaoRan2211/Python-Notepad/assets/112704328/b615219b-2655-4b85-876a-89feae8932b4)  
 ## 1.1:  
